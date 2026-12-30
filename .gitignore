@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+publish-next/
+publish_new/
+snapshots/
+.vs/
+*.user
+*.suo
+*.tmp
